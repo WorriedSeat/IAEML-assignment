@@ -1,0 +1,9 @@
+jax
+chex
+optax
+equinox
+flax        # use flax or equinox
+
+numpy
+pygame
+imageio  # For video saving in eval_ppo.py (optional, but recommended)
